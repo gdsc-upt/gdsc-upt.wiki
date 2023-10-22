@@ -17,5 +17,5 @@ To access the valuable benefits of the GitHub Student Developer Pack, follow the
 4. **Upload Your Student License**
    - Attach an image of your student license, ensuring the year and your student ID are clearly visible.
    ![image](https://github.com/gdsc-upt/gdsc-upt/assets/32220246/e04d171b-24e4-49ce-a004-60f9266bb10b)
-5. **Click **Process my application.** 
+5. **Click Process my application.** 
    - The application will take at most 72 hours.
