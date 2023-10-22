@@ -1,13 +1,24 @@
-# GitHub Student Developer Pack
-**In order to get GitHub Student Developer Pack**:
-- If you don't already have a **GitHub account**, sign up for one at [GitHub](https://github.com).
-- Apply for [StudentPack](https://education.github.com/discount_requests/application).
-Note: You need to use the **university mail**.
-![image](https://github.com/gdsc-upt/gdsc-upt/assets/32220246/213a5450-0f92-457c-bce6-9ee6c3c2ec21)
-- Describe how you plan to use GitHub and **press continue**.
-![image](https://github.com/gdsc-upt/gdsc-upt/assets/32220246/88ca7db4-6bf4-46ac-a330-76a155affed0)
-- Upload an image with your student license, make sure the year and ID are visible.
-![image](https://github.com/gdsc-upt/gdsc-upt/assets/32220246/e04d171b-24e4-49ce-a004-60f9266bb10b)
-- Click **Process my application.** The application will take at most 72 hours.
+# How to Get the GitHub Student Developer Pack
 
+To access the valuable benefits of the GitHub Student Developer Pack, follow these steps:
 
+1. **Create a GitHub Account**
+   - If you don't already have a GitHub account, sign up at [GitHub](https://github.com).
+
+2. **Apply for the Student Pack**
+   - Go to the [StudentPack application page](https://education.github.com/discount_requests/application).
+   - Use your university email for this application.
+
+3. **Explain Your GitHub Usage**
+   - Describe your intended use of GitHub for educational purposes and beyond.
+
+4. **Upload Your Student License**
+   - Attach an image of your student license, ensuring the year and your student ID are clearly visible.
+
+5. **Submit Your Application**
+   - Click the "Process my application" button to send your request.
+
+6. **Wait for Approval**
+   - Please be patient; the application may take up to 72 hours to be processed.
+
+Follow these steps to unlock a world of opportunities and resources provided by the GitHub Student Developer Pack. Happy coding! 🚀👩‍💻👨‍💻
