@@ -27,6 +27,8 @@ To access the valuable benefits of the GitHub Student Developer Pack, follow the
    - Click **Process my application**.
    - The application will take at most 72 hours.
 
+**You're done!**
+
 
 
 
