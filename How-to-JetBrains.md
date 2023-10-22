@@ -16,3 +16,5 @@
 
 3. **Confirm you license via email**
    - Click the confirmation link.
+
+**You're done!**
