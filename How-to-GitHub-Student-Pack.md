@@ -12,7 +12,7 @@ To access the valuable benefits of the GitHub Student Developer Pack, follow the
    ![image](https://github.com/gdsc-upt/gdsc-upt/assets/32220246/213a5450-0f92-457c-bce6-9ee6c3c2ec21)
 
 3. **Explain Your GitHub Usage and Submit**
-   - Describe your intended use of GitHub for educational purposes.
+   - Describe your intended use of GitHub for educational purposes. (for example: "I want to work on university projects")
 
    ![image](https://github.com/gdsc-upt/gdsc-upt/assets/32220246/88ca7db4-6bf4-46ac-a330-76a155affed0)
 
