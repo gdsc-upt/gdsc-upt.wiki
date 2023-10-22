@@ -12,8 +12,8 @@ To access the valuable benefits of the GitHub Student Developer Pack, follow the
 
 3. **Explain Your GitHub Usage and Submit**
    - Describe your intended use of GitHub for educational purposes.
-   - Press continue.
    ![image](https://github.com/gdsc-upt/gdsc-upt/assets/32220246/88ca7db4-6bf4-46ac-a330-76a155affed0)
+   - Press continue.
 
 4. **Upload Your Student License**
    - Attach an image of your student license, ensuring the year and your student ID are clearly visible.
