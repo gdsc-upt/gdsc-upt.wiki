@@ -3,6 +3,7 @@
 To access the valuable benefits of the GitHub Student Developer Pack, follow these steps:
 
 1. **Create a GitHub Account**
+   - If you **already have** an account, skip this step.
    - If you don't already have a GitHub account, sign up at [GitHub](https://github.com).
 
 2. **Apply for the Student Pack**
